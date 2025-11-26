@@ -1,0 +1,16 @@
+mkdir winston-logging-app 
+cd winston-logging-app 
+npm init -y 
+npm install express Winston 
+
+node app.js 
+
+
+flask
+mkdir flask-logging-app 
+cd flask-logging-app 
+python -m venv venv 
+source venv/bin/activate 
+pip install Flask
+
+python app.py 
